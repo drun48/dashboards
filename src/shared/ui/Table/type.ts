@@ -17,3 +17,10 @@ export type Props<T extends Record<string, unknown>> = TPropsWithUi<
     },
     typeof TableTheme
 >;
+
+export type TablePaggionationProps<T extends Record<string, unknown>> = Omit<Props<T>, 'footerRender'> & {
+    page: number;
+    pageSize: number;
+    total: number;
+    onPageChange: (page: number) => void;
+};

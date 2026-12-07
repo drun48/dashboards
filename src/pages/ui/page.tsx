@@ -1,5 +1,7 @@
 import { Sidebar } from "@/widgets/NavigationSidebar";
 import Table from "@/shared/ui/Table/BaseTable";
+import BaseInput from "@/shared/ui/Input/BaseInput";
+import InputSearch from "@/shared/ui/Input/InputSearch";
 
 export default function UIPage() {
   const data = [
@@ -18,6 +20,8 @@ export default function UIPage() {
     <>
       {/* <Sidebar /> */}
       <Table columns={columns} data={data} />
+      <BaseInput placeholder="dsds4343433" />
+      <InputSearch />
     </>
   );
 }
