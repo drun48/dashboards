@@ -2,6 +2,7 @@ import { Sidebar } from "@/widgets/NavigationSidebar";
 import Table from "@/shared/ui/Table/BaseTable";
 import BaseInput from "@/shared/ui/Input/BaseInput";
 import InputSearch from "@/shared/ui/Input/InputSearch";
+import BaseButton from "@/shared/ui/Button/BaseButton";
 
 export default function UIPage() {
   const data = [
@@ -22,6 +23,13 @@ export default function UIPage() {
       <Table columns={columns} data={data} />
       <BaseInput placeholder="dsds4343433" />
       <InputSearch />
+      <div className="flex gap-2">
+        <BaseButton>button 1</BaseButton>
+        <BaseButton variant="secondary">button 2</BaseButton>
+        <BaseButton variant="success">button 3</BaseButton>
+        <BaseButton variant="error">button 4</BaseButton>
+        <BaseButton disabled={true}>button 5</BaseButton>
+      </div>
     </>
   );
 }
