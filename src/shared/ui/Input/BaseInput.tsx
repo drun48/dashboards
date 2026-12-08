@@ -8,6 +8,7 @@ export default function BaseInput({
   theme = defaultTheme,
   leading,
   trailing,
+  className,
   ...rest
 }: InternalInputProps) {
   return (
@@ -17,9 +18,9 @@ export default function BaseInput({
           {leading()}
         </span>
       )}
-      <input {...rest} className={theme.input({ class: ui?.input })} />
+      <input {...rest} className={theme.input({ class: [ui?.input, className] })} />
       {trailing && (
-        <span className={theme.leading({ class: ui?.leading })}>
+        <span className={theme.trailing({ class: ui?.trailing })}>
           {trailing()}
         </span>
       )}
