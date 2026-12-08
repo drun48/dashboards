@@ -21,8 +21,12 @@ export default function UIPage() {
     <>
       {/* <Sidebar /> */}
       <Table columns={columns} data={data} />
-      <BaseInput placeholder="dsds4343433" />
-      <InputSearch />
+      <div className="flex gap-2">
+      <BaseInput placeholder="dsds4343433" label="dasdas"/>
+      <InputSearch label="Поиск"/>
+      <BaseInput placeholder="dsds4343433" label="dasdas" errorMessage="Ошибка"/>
+      <BaseInput placeholder="dsds4343433" type='checkbox' label="dddddd" />
+      </div>
       <div className="flex gap-2">
         <BaseButton>button 1</BaseButton>
         <BaseButton variant="secondary">button 2</BaseButton>
